@@ -1,0 +1,52 @@
+DISCLAIMER — UNOFFICIAL BANNERLORD 1.5.7 PORT
+
+I am not the author of Captivity Events, nor am I a modder. This is an experimental attempt to adapt Bannerlord Mod: Captivity Events 1400 by BadListener to Bannerlord 1.5.7.
+
+All compatibility changes for this port were produced using Codex (ChatGPT), building on Frank Sallvainian's 1.4.7 compatibility addon and safety fixes.
+
+USE THIS VERSION ENTIRELY AT YOUR OWN RISK. Please back up your saves and the original module before installing it.
+
+LIMITED TESTING COMPLETED
+
+- The game and framework load.
+- Events trigger and their choices execute.
+- Some character parameters change as expected.
+- Saving and loading work in the tested scenarios, including an autosave made during a captivity event chain.
+- The base event pack and some additional CE content packs appear to work.
+
+NOT FULLY TESTED
+
+- Naval events and the naval addon.
+- Compatibility with all dependent content packs and submodules.
+- Every event branch, consequence, or parameter.
+- Long-term campaign stability and compatibility with older modded saves.
+
+This should be considered an alpha compatibility port.
+
+PACKAGES
+
+- A ready-to-install module for players.
+- A developer package containing the source code and tools needed to reproduce this compatibility port from the included original CE binary: the compatibility adapter, binary patcher, tests, and the 1.4.7 safety-layer source.
+
+The developer package does not contain the complete original Captivity Events source code.
+
+CREDITS AND OWNERSHIP
+
+Captivity Events was created by BadListener:
+https://www.loverslab.com/profile/5266607-badlistener/
+
+It was uploaded to Nexus Mods by TheBadListener:
+https://www.nexusmods.com/mountandblade2bannerlord/mods/1226
+
+This port also uses the captivity-events-1.4.7-compatibility-addon and its source code. Credit and thanks go to Frank Sallvainian:
+https://github.com/Sallvainian/Bannerlord-Community-Mod-Fixes/tree/main/mods/captivity-events-1.4.7-compatibility-addon
+
+All original code, assets, and other materials remain the work of their respective authors under their original terms. This port claims no ownership of, and does not relicense, the original mod or addon. Existing license and attribution notices are preserved.
+
+If any author objects to the inclusion or use of their work, or if site staff consider this upload inappropriate, please contact me by private message. I will remove the upload as soon as I see the message.
+
+SUPPORT
+
+I cannot promise fixes or ongoing maintenance. However, if you provide a clear description of a problem, reproduction steps, your mod list, and relevant logs or a crash report, I may try to investigate.
+
+This is intended as a temporary workaround. Once an official update supporting Bannerlord 1.5.7 is available, I intend to withdraw this port.
